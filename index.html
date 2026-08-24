@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>Lista Telefônica Lemar</title>
+<meta name="description" content="Lista telefônica de apoio ao motorista da Lemar Transportes.">
+<link rel="icon" type="image/png" href="assets/logo-lemar-preto.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <img class="header-logo" src="assets/logo-lemar-branco.png" alt="Lemar Transportes">
+    <span class="header-title">APOIO AO MOTORISTA</span>
+  </div>
+</header>
+
+<main class="main">
+  <section class="intro">
+    <p class="eyebrow">CONTATOS ÚTEIS</p>
+    <h1>Quem você precisa chamar?</h1>
+    <p class="subtitle">Encontre o contato certo e fale com nosso time de forma rápida.</p>
+  </section>
+
+  <section class="search-area">
+    <label for="search-input" class="visually-hidden">Buscar por nome ou cargo</label>
+    <input
+      type="search"
+      id="search-input"
+      class="search-input"
+      placeholder="Buscar por nome ou cargo"
+      aria-label="Buscar por nome ou cargo"
+      autocomplete="off">
+  </section>
+
+  <nav class="filters" aria-label="Filtrar contatos por setor">
+    <button type="button" class="filter-btn is-active" data-setor="Todos" aria-pressed="true">Todos</button>
+    <button type="button" class="filter-btn" data-setor="SSMA" aria-pressed="false">SSMA</button>
+    <button type="button" class="filter-btn" data-setor="Operações" aria-pressed="false">Operações</button>
+    <button type="button" class="filter-btn" data-setor="RH" aria-pressed="false">RH</button>
+    <button type="button" class="filter-btn" data-setor="Manutenção" aria-pressed="false">Manutenção</button>
+  </nav>
+
+  <section class="contacts-area">
+    <div id="contacts-grid" class="contacts-grid" aria-live="polite"></div>
+
+    <div id="empty-state" class="empty-state" hidden>
+      <p class="empty-title">Nenhum contato encontrado</p>
+      <p class="empty-text">Este setor ainda não possui contatos cadastrados ou a busca não encontrou resultados.</p>
+      <button type="button" id="show-all-btn" class="show-all-btn">Ver todos os contatos</button>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>Lemar Transportes &mdash; Apoio ao Motorista</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
